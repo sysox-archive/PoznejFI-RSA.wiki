@@ -4,7 +4,7 @@
 
 2. Zkuste si spočítat hodnoty 2^i mod 11 pro dostatečně mnoho hodnot i. \
 **Otázka 2**: Můžete to provést, aniž byste počítali 2^i?  \
-[[Odpověď 1|Odpověď 1]]
+[[Odpověď 2|Odpověď 2]]
 
 3. Spočítejte hodnoty m^i mod 11 pro co nejvíce různých dvojic m,i. \
 Snažte se objevit strukturu a zformulovat, co platí. Můžete přitom využít vizualizaci v Sage.  \
