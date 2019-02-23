@@ -1,0 +1,1 @@
+**Odpověď:** Hodnoty se vždy opakují v cyklu s periodou 1,2,5 nebo 10 (v závislosti na m). Pro všechna m tedy platí m^11 = m mod 11
