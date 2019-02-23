@@ -1,0 +1,1 @@
+**Odpověď:** Vyhoví libovolné x dělitelné 10 a y dávající zbytek 1 mod 10.
