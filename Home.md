@@ -11,7 +11,8 @@ Snažte se objevit strukturu a zformulovat, co platí. Můžete přitom využít
 [[Odpověď 3|Odpověď 3]]
 
 4. Vypočítejte zpaměti hodnoty 2^12 mod 11, 3^13 mod 11 a 5^1230 mod 11. \
-Jaký trik se dá použít? [[Odpověď 4|Odpověď 4]]
+Jaký trik se dá použít? \
+[[Odpověď 4|Odpověď 4]]
 
 
 5. Uveďte několik různých x,y takových, že 2^x = 1 mod 11 a 3^y = 3 mod 11. \
