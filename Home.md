@@ -54,9 +54,9 @@ Nápověda: Dané moduly mají něco společného.
 15. Skuste zmenit Honzuv hlasovaci listek a sfalsovat jeho elektronicky podpis. \
 **Jan_ticket.txt** - Honzuv ticket \
 **Jan_pub.pem** - Honzuv verejni klic \
-**Realni privat RSA.ipynb** = jak skonstruovat realni RSA privatni klic. \
+**Realni privat RSA.ipynb** - jak skonstruovat realni RSA privatni klic. \
 **readme.txt** - jak se podepisuje a overuje podpis. \
-Honzuv verejni klic mozno zlomit pomoci 14.
+Honzuv verejni klic mozno zlomit pomoci postupu z 14.
 
 
 
