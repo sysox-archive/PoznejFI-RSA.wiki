@@ -1,0 +1,1 @@
+**Odpověď:** Půjde o třetí odmocninu, tj. funkci D(t)=t^(1/3).
