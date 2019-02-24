@@ -36,7 +36,7 @@ Jaký trik se dá použít? \
 
 
 11. Jste tajný agent a veřejný RSA klíč vašeho kolegy je (n = 1000000016000000063, e = 5). \
- Zašifrujte pro něj zprávu m=100000000. \
+ Zašifrujte pro něj zprávu m=1000000. \
 [[Odpověď 11|Odpověď 11]]
 
 12. Neznámý agent vašemu kolegovi z úlohy 11 také poslal zprávu, kterou se vám podařilo zachytit. \
